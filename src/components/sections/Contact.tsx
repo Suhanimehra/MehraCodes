@@ -136,7 +136,7 @@ const Contact = () => {
             Initiate a <span className="text-muted-foreground font-normal">Conversation</span>.
           </h2>
           <p className="text-muted-foreground text-base md:text-lg max-w-xl">
-            Whether you have an ambitious product idea, an engineering role, or a consulting inquiry, my inbox is always open.
+            I'm open to entry-level AI/ML roles, applied AI projects, and opportunities in NLP and computer vision.
           </p>
         </div>
 

@@ -26,7 +26,7 @@ const Footer = () => {
               </span>
             </div>
             <p className="text-xs font-mono text-muted-foreground text-center md:text-left">
-              Engineered with React, TypeScript, GSAP & Tailwind CSS.
+              Focused on machine learning, NLP & computer vision.
             </p>
           </div>
 
@@ -76,7 +76,7 @@ const Footer = () => {
         <div className="mt-8 pt-6 border-t border-border flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-muted-foreground gap-4">
           <p>© {currentYear} {profile.name}. All rights reserved.</p>
           <p className="text-muted-foreground/60">
-            Clean, accessible, production-ready code.
+            Practical AI, continuous learning and reproducible experiments.
           </p>
         </div>
       </div>

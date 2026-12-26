@@ -1,7 +1,7 @@
 # 👩‍💻 MehraCodes – Portfolio of Suhani Mehra
 
-Welcome to my personal developer portfolio!  
-This site showcases my work, technical skills, certifications, and journey as a **Full-Stack Developer** passionate about building meaningful digital experiences.
+Welcome to my personal AI/ML portfolio!
+This site showcases my work, technical skills, certifications, and journey as a **AI/ML-focused Computer Science graduate pursuing PGCP-AI at C-DAC Bengaluru**, working on machine learning, NLP, computer vision and applied generative AI.
 
 
 ---
@@ -9,7 +9,13 @@ This site showcases my work, technical skills, certifications, and journey as a 
 🔗 [Visit Portfolio](https://mehra-codes.vercel.app)
 ---
 
-## 🛠️ Tech Stack
+## 🧠 AI/ML Focus
+
+- Python, SQL, machine learning and deep learning
+- Natural language processing, retrieval-augmented generation and computer vision
+- FastAPI, PostgreSQL and pgvector for applied AI
+
+## 🛠️ Website Tech Stack
 
 - **Frontend:** React.js, TypeScript, Tailwind CSS
 - **Animations & Interactions:** Framer Motion, GSAP (with ScrollTrigger & @gsap/react), Anime.js, Lenis (Smooth Scroll)
@@ -45,11 +51,11 @@ This site showcases my work, technical skills, certifications, and journey as a 
 
 ## 🧠 What I’ve Built
 
-- **CollegHive** – Campus collab platform (React + Firebase)
-- **Face Recognition Attendance** – Python + OpenCV project
-- **Power BI Climate Dashboard** – Cleaned and visualized weather data
-- **TapNTrip** – Travel UI for elderly users
-- **Image Cartoonifier** – Deployed image transformation tool
+- **Intelligent Document Assistant** – [RAG document Q&A](https://github.com/Suhanimehra/rag_assistant)
+- **Presence** – [Face verification attendance](https://github.com/Suhanimehra/Face-Recognition_attendance-system)
+- **Visual Question Answering** – [Multimodal ResNet18 and BERT experiment](https://github.com/Suhanimehra/Visual-Question-Answering-project)
+- **Power BI Climate Dashboard** – Data analytics and visualization
+- **ToonVision** – [Computer vision image stylization](https://github.com/Suhanimehra/Image-Cartoonifier)
 
 
 

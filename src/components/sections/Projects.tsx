@@ -16,10 +16,10 @@ const Projects = () => {
               <span>SELECTED REPOSITORIES & CREATIONS</span>
             </div>
             <h2 className="text-3xl md:text-5xl font-bold font-display tracking-tight text-foreground">
-              Featured <span className="text-muted-foreground font-normal">Engineering Projects</span>.
+              Featured <span className="text-muted-foreground font-normal">AI/ML Projects</span>.
             </h2>
             <p className="text-muted-foreground text-base md:text-lg max-w-xl">
-              Production web applications, computer vision models, and analytical platforms built for performance and reliability.
+              Applied AI, document intelligence, computer vision, deep learning and data analysis projects.
             </p>
           </div>
 

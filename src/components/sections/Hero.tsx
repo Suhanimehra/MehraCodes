@@ -34,7 +34,7 @@ const Hero = () => {
 
   // Manifesto paragraph to reveal word-by-word on scroll
   const manifesto =
-    "I engineer high-performance web systems, real-time computer vision models, and analytical dashboards. Built with architectural discipline, clean modular code, and an obsession with speed.";
+    "I build applied AI solutions with machine learning, computer vision, and retrieval-augmented generation. My focus is turning data into useful models through thoughtful experimentation, evaluation, and deployment.";
 
   const words = manifesto.split(" ");
 
@@ -110,7 +110,7 @@ const Hero = () => {
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           >
             <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-bold font-display tracking-tighter text-foreground leading-[0.92] select-none">
-              SOFTWARE
+              AI / ML
             </h1>
           </motion.div>
 
@@ -130,7 +130,7 @@ const Hero = () => {
             transition={{ duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
           >
             <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-bold font-display tracking-tighter text-foreground leading-[0.92] select-none">
-              & ANALYST.
+              & BUILDER.
             </h1>
           </motion.div>
         </div>

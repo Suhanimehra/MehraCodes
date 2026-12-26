@@ -16,7 +16,7 @@ const Experience = () => {
             Experience & <span className="text-muted-foreground font-normal">Milestones</span>.
           </h2>
           <p className="text-muted-foreground text-base md:text-lg max-w-xl">
-            Hands-on software engineering experience delivering production code and real-world tools.
+            Applied AI training and hands-on experience with machine learning and generative AI.
           </p>
         </div>
 

@@ -2,34 +2,30 @@
   "profile": {
     "name": "Suhani Mehra",
     "brand": "Mehra.Codes",
-    "title": "Full-Stack Software Engineer & Data Analyst",
+    "title": "AI/ML Engineer | PGCP-AI",
     "headline": {
-      "line1": "Full-Stack",
-      "line2": "Software Engineer",
-      "line3": "& Data Analyst."
+      "line1": "AI / ML",
+      "line2": "ENGINEER",
+      "line3": "& BUILDER."
     },
     "status": "AVAILABLE FOR NEW OPPORTUNITIES",
-    "bio": "I build scalable web platforms, real-time computer vision systems, and analytical dashboards using React, Python, and modern cloud technologies.",
-    "shortBio": "A self-driven Computer Science engineer combining strong algorithmic foundations with modern web interfaces and data analytics.",
+    "bio": "I build applied AI systems using Python, machine learning, computer vision, NLP, and retrieval-augmented generation.",
+    "shortBio": "Computer Science graduate pursuing PGCP-AI at C-DAC Bengaluru, focused on machine learning, deep learning, NLP, computer vision and applied GenAI.",
     "resumePath": "/assets/suhani_resume.pdf",
     "systemConfig": {
       "fileName": "suhani.config.ts",
-      "specialization": [
-        "Web Architecture",
-        "Computer Vision",
-        "Data Dashboards"
-      ],
-      "stack": [
-        "React",
-        "TypeScript",
-        "Python",
-        "OpenCV",
-        "Power BI"
-      ],
+      "specialization": ["Machine Learning", "Generative AI & NLP", "Computer Vision"],
+      "stack": ["Python", "Scikit-learn", "PyTorch", "OpenCV", "FastAPI"],
       "status": "ready_to_deploy",
       "metrics": [
-        { "label": "Projects Shipped", "value": "15+" },
-        { "label": "CV Precision", "value": "90%+" }
+        {
+          "label": "AI Training",
+          "value": "PGCP-AI"
+        },
+        {
+          "label": "CSE Graduate",
+          "value": "B.Tech"
+        }
       ]
     }
   },
@@ -42,76 +38,71 @@
       "linkedin": "https://www.linkedin.com/in/suhanimehra",
       "emailUrl": "mailto:mehrasuhani.sm88@gmail.com"
     },
-    "engagements": [
-      "• Full-Stack Engineering",
-      "• Frontend Architecture (React)",
-      "• Data Analytics & Power BI",
-      "• Full-Time & Contract Roles"
-    ]
+    "engagements": ["• AI/ML Engineering", "• Generative AI & NLP", "• Computer Vision & Deep Learning", "• Entry-Level AI/ML Roles"]
   },
   "about": {
     "philosophy": {
       "tag": "My Philosophy",
-      "heading": "Turning complex problems into clean, maintainable systems.",
-      "paragraph1": "From developing computer vision systems with real-time facial recognition to creating accessible travel booking platforms and enterprise-grade data dashboards, my focus is practical engineering impact.",
-      "paragraph2": "I prioritize clean architecture, performant user interactions, and robust layouts that look exceptional across every screen size."
+      "heading": "Turning data into practical AI solutions.",
+      "paragraph1": "My work spans document question answering with retrieval-augmented generation, face recognition attendance, multimodal deep learning, and data analysis. I am developing my AI/ML foundations through PGCP-AI at C-DAC Bengaluru.",
+      "paragraph2": "I focus on data preparation, reproducible experiments, model evaluation, and deploying AI-backed applications through Python APIs."
     },
     "stats": [
       {
-        "value": "15+",
-        "label": "Projects Shipped & Deployed"
+        "value": "PGCP-AI",
+        "label": "C-DAC Bengaluru | Pursuing"
       },
       {
-        "value": "Full-Stack",
-        "label": "React • Python • Cloud • Power BI"
+        "value": "7.70 / 10",
+        "label": "B.Tech CSE | Madhav Institute of Technology and Science, Gwalior | 2026"
       }
     ],
     "pillars": [
       {
         "id": "web",
-        "title": "Full-Stack Web Engineering",
-        "desc": "Architecting responsive, high-performance web applications using React, TypeScript, Vite, and clean modular state management."
+        "title": "Machine Learning & Deep Learning",
+        "desc": "Exploring supervised and unsupervised learning, neural networks, feature engineering and model evaluation."
       },
       {
         "id": "data",
-        "title": "Data Intelligence & Analytics",
-        "desc": "Transforming raw data into actionable insights through custom Python analytics pipelines and executive Power BI dashboards."
+        "title": "NLP & Generative AI",
+        "desc": "Building document Q&A pipelines using embeddings, vector search, retrieval-augmented generation and LLMs."
       },
       {
         "id": "cloud",
-        "title": "Scalable Systems & Cloud",
-        "desc": "Designing secure backend services, Firebase cloud solutions, and robust REST APIs with Python (Flask/Django)."
+        "title": "Computer Vision & Applied AI",
+        "desc": "Developing image processing and face verification solutions with OpenCV and Python, backed by FastAPI services."
       }
     ]
   },
   "projects": [
     {
-      "title": "CollegHive — Campus Collaboration Hub",
-      "category": "Full-Stack Web App",
-      "description": "A centralized real-time campus collaboration platform enabling verified student networking, academic resource sharing, and campus event coordination.",
+      "title": "Intelligent Document Assistant (RAG)",
+      "category": "Generative AI & NLP",
+      "description": "Document Q&A assistant with embeddings, vector retrieval, source-grounded responses and role-based access, using FastAPI and PostgreSQL.",
       "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&auto=format&fit=crop&q=80",
-      "technologies": ["React.js", "Firebase", "Firestore", "Tailwind CSS"],
-      "github": "https://github.com/Suhanimehra",
-      "featured": true
+      "technologies": ["Python", "FastAPI", "RAG", "PostgreSQL", "pgvector"],
+      "github": "https://github.com/Suhanimehra/rag_assistant",
+      "featured": true,
+      "live": "https://rag-assistant-b1lb.onrender.com"
     },
     {
-      "title": "Real-Time Face Recognition Attendance",
+      "title": "Presence — Face Verification Attendance",
       "category": "AI & Computer Vision",
-      "description": "Automated attendance system leveraging OpenCV facial landmark detection with 90%+ recognition precision and instant database synchronization.",
+      "description": "Consent-based attendance demo using YuNet face detection and SFace embeddings, with account-scoped verification, PostgreSQL and attendance reporting.",
       "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&auto=format&fit=crop&q=80",
-      "technologies": ["Python", "OpenCV", "SQLite", "NumPy"],
+      "technologies": ["Python", "OpenCV", "FastAPI", "PostgreSQL"],
       "github": "https://github.com/Suhanimehra/Face-Recognition_attendance-system",
-      "live": "https://face-recognition-attendance-system-6.onrender.com/",
+      "live": "https://face-recognition-attendance-system-zpq0.onrender.com/",
       "featured": true
     },
     {
-      "title": "TapNTrip — Accessible Travel Booking",
-      "category": "Web Application & UX",
-      "description": "Designed specifically for elderly and accessibility-first travelers, featuring high-contrast intuitive navigation, assistive booking, and role-based auth.",
+      "title": "Visual Question Answering",
+      "category": "Multimodal Deep Learning",
+      "description": "Experimental VQA pipeline combining ResNet18 image features with BERT question embeddings for answer classification on VQA v2.",
       "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&auto=format&fit=crop&q=80",
-      "technologies": ["React.js", "Firebase Auth", "Tailwind CSS"],
-      "github": "https://github.com/Suhanimehra/TapNTrip",
-      "live": "https://tap-n-trip.vercel.app/"
+      "technologies": ["Python", "PyTorch", "ResNet18", "BERT"],
+      "github": "https://github.com/Suhanimehra/Visual-Question-Answering-project"
     },
     {
       "title": "Delhi Climate Intelligence Dashboard",
@@ -119,94 +110,81 @@
       "description": "Comprehensive Power BI interactive dashboard visualizing multi-year historical temperature, air pressure, and climate volatility metrics.",
       "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=80",
       "technologies": ["Power BI", "DAX", "Data Modeling", "Python"],
-      "github": "https://github.com/Suhanimehra"
+      "github": "https://github.com/Suhanimehra/Data_analytics"
     },
     {
-      "title": "Image Cartoonifier & Neural Filter",
+      "title": "ToonVision — Image Stylization Studio",
       "category": "Computer Vision & Processing",
-      "description": "A cloud-hosted image transformation tool applying bilateral filtering and adaptive edge masking to render photographs as comic illustrations.",
+      "description": "Computer vision image stylization using OpenCV filtering, Canny edge detection and sampled K-means color clustering, served through FastAPI.",
       "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop&q=80",
-      "technologies": ["Python", "OpenCV", "Flask", "Render"],
-      "github": "https://github.com/Suhanimehra",
-      "live": "https://image-cartoonifier-1.onrender.com/"
+      "technologies": ["Python", "OpenCV", "K-means", "FastAPI"],
+      "github": "https://github.com/Suhanimehra/Image-Cartoonifier"
     }
   ],
   "skills": {
     "competencies": [
       {
-        "name": "Frontend Engineering (React & TypeScript)",
-        "level": 94,
-        "description": "Modular component architecture, modern state, Next.js, and performance tuning."
+        "name": "Machine Learning & Deep Learning",
+        "description": "Supervised and unsupervised learning, neural networks, feature engineering and evaluation."
       },
       {
-        "name": "Python & Computer Vision (OpenCV)",
-        "level": 90,
-        "description": "Automated facial recognition, real-time image filtering, NumPy & Pandas analytics."
+        "name": "Natural Language Processing & GenAI",
+        "description": "Text preprocessing, embeddings, document retrieval and RAG."
       },
       {
-        "name": "Data Analytics & Power BI",
-        "level": 88,
-        "description": "DAX measures, relational star schema modeling, interactive KPI executive reporting."
+        "name": "Computer Vision",
+        "description": "Image processing, face detection and verification with OpenCV."
       },
       {
-        "name": "Cloud Backend & RESTful Services",
-        "level": 85,
-        "description": "Firebase Firestore, Flask/Django APIs, secure authentication, and cloud deployment."
+        "name": "Applied AI & Data",
+        "description": "Python APIs, SQL, vector databases, and exploratory data analysis."
       }
     ],
     "categories": [
       {
         "id": "languages",
-        "title": "Core Languages",
-        "description": "Foundational programming and scripting languages for production systems",
-        "skills": ["Python", "TypeScript", "JavaScript", "C / C++", "SQL", "HTML5 & CSS3"]
+        "title": "Python & Data",
+        "description": "Programming, data preparation and analysis",
+        "skills": ["Python", "SQL", "Pandas", "NumPy", "Matplotlib", "Power BI"]
       },
       {
         "id": "frontend",
-        "title": "Frontend & UI",
-        "description": "Modern client-side frameworks, libraries, and design systems",
-        "skills": ["React.js", "Next.js", "Tailwind CSS", "Vite", "Framer Motion", "Radix UI", "State Management"]
+        "title": "Machine Learning & Deep Learning",
+        "description": "Model development, training and evaluation",
+        "skills": ["Scikit-learn", "PyTorch", "TensorFlow", "Neural Networks", "Model Evaluation", "Feature Engineering"]
       },
       {
         "id": "data",
-        "title": "Data & Machine Vision",
-        "description": "Exploratory data analysis, mathematical modeling, and computer vision",
-        "skills": ["Power BI", "OpenCV", "Pandas", "NumPy", "DAX Modeling", "Exploratory Analytics", "Data Cleaning"]
+        "title": "NLP & Computer Vision",
+        "description": "Language, image and multimodal applications",
+        "skills": ["NLTK", "spaCy", "OpenCV", "Word Embeddings", "RAG", "BERT", "CNNs"]
       },
       {
         "id": "backend",
-        "title": "Backend & Cloud",
-        "description": "Server runtimes, databases, cloud platforms, and developer tooling",
-        "skills": ["Firebase Firestore", "Flask", "Django", "Node.js", "Git & GitHub", "Cloud Deployments", "REST APIs"]
+        "title": "Applied AI & Deployment",
+        "description": "AI-backed services, retrieval and data platforms",
+        "skills": ["FastAPI", "PostgreSQL", "pgvector", "Ollama", "Git & GitHub", "REST APIs", "Apache Spark"]
       }
     ]
   },
   "experience": [
     {
-      "role": "Full-Stack Web Development Intern",
-      "company": "Eways Services",
-      "location": "Remote / Hybrid",
-      "period": "May 2024 – July 2024",
-      "description": "Spearheaded development of a high-accessibility pilgrimage booking application tailored for senior citizens and elderly travelers.",
-      "highlights": [
-        "Architected responsive, accessible UI with React.js, Tailwind CSS, and Firebase authentication.",
-        "Engineered assistive voice search and instant multi-channel emergency alert dispatch.",
-        "Optimized client performance, achieving sub-second page transitions across mobile devices."
-      ],
-      "technologies": ["React.js", "Firebase", "Tailwind CSS", "JavaScript", "REST APIs"]
+      "role": "PGCP in Artificial Intelligence (PGCP-AI)",
+      "company": "C-DAC Bengaluru",
+      "location": "Bengaluru, India",
+      "period": "2026 – Present",
+      "description": "Postgraduate training focused on applied AI, machine learning, deep learning and AI compute platforms.",
+      "highlights": ["Studying mathematics and statistics for AI, practical machine learning and deep neural networks.", "Working through NLP, computer vision and data analytics exercises in Python.", "Developing practical skills in model evaluation and AI compute workflows."],
+      "technologies": ["Python", "Machine Learning", "Deep Learning", "NLP", "Computer Vision"]
     },
     {
-      "role": "Undergraduate Computer Science Researcher & Developer",
-      "company": "Academic & Open-Source Projects",
-      "location": "MITS",
-      "period": "2023 – Present",
-      "description": "Led end-to-end development of data-intensive systems, including real-time facial recognition attendance and campus collaboration platforms.",
-      "highlights": [
-        "Engineered automated OpenCV face recognition pipeline delivering 90%+ recognition precision.",
-        "Designed and delivered interactive Power BI dashboards for climate and operational analytics.",
-        "Active mentor and collaborator in peer hackathons and competitive programming challenges."
-      ],
-      "technologies": ["Python", "OpenCV", "Power BI", "DAX", "SQL", "Git"]
+      "role": "Python / Generative AI Intern",
+      "company": "PyKube Technologies",
+      "location": "India",
+      "period": "Jan 2026 – May 2026",
+      "description": "Developed a retrieval-augmented document assistant for question answering over uploaded documents.",
+      "highlights": ["Built FastAPI endpoints for document ingestion, authentication and question answering.", "Implemented document chunking, text embeddings, cosine similarity retrieval and conversation memory.", "Worked with PostgreSQL, pgvector, and large language models for grounded responses."],
+      "technologies": ["Python", "FastAPI", "RAG", "PostgreSQL", "pgvector"]
     }
   ],
   "achievements": [

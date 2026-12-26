@@ -15,10 +15,10 @@ const About = () => {
         {/* Section Header */}
         <div className="flex flex-col items-center md:items-start mb-16 space-y-3">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary border border-border text-xs font-mono text-muted-foreground">
-            <span>ABOUT & ARCHITECTURE</span>
+            <span>ABOUT & AI FOCUS</span>
           </div>
           <h2 className="text-3xl md:text-5xl font-bold font-display tracking-tight text-foreground">
-            Engineering software with <span className="text-muted-foreground font-normal">clarity & precision</span>.
+            Building intelligent systems with <span className="text-muted-foreground font-normal">clarity & precision</span>.
           </h2>
           <p className="text-muted-foreground text-base md:text-lg max-w-2xl">
             {profile.shortBio}

@@ -28,10 +28,10 @@ const Skills = () => {
             <span>CAPABILITIES & TOOLING</span>
           </Badge>
           <h2 className="text-2xl sm:text-4xl font-bold font-display tracking-tight text-foreground">
-            Technical Stack & <span className="text-muted-foreground font-normal">Architecture</span>.
+            AI/ML Stack & <span className="text-muted-foreground font-normal">Tooling</span>.
           </h2>
           <p className="text-muted-foreground text-sm sm:text-base max-w-2xl">
-            Core programming languages, client architectures, analytical libraries, and cloud runtimes.
+            Machine learning, deep learning, NLP, computer vision and applied AI tools.
           </p>
         </div>
 
@@ -86,7 +86,7 @@ const Skills = () => {
                   <div className="pt-3 border-t border-border flex items-center justify-between text-[10px] font-mono text-muted-foreground/80">
                     <span className="flex items-center gap-1">
                       <CheckCircle2 className="w-3 h-3 text-foreground/70" />
-                      <span>Production</span>
+                      <span>Practice</span>
                     </span>
                     <span className="text-neutral-500">Active</span>
                   </div>
